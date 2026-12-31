@@ -1,4 +1,4 @@
 streamlit
-pandas
-numpy
-joblib
+pandas==2.2.3
+numpy==2.4.6
+joblib==1.6.0
